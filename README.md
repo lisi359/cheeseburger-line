@@ -8,4 +8,4 @@ Entry for [One-Line Cheeseburger Recipe](https://make.fun/bounty/u-quiet-lynx-90
 
 > Toasted bun, 2oz beef smashed with salt, American cheese melted over pickles and minced onion, ketchup-mustard swirl; wrap 60 seconds to steam it soft.
 
-`main.ts` validates the 151/160-character line and writes it to `/output/entry.txt`. Run with `node main.ts`.
+Wrap 60 seconds to steam it soft — the fast-food step home versions skip. `main.ts` validates the 151/160-character line and writes it to `/output/entry.txt`. Run with `node main.ts`.

@@ -3,6 +3,7 @@
 // The details that sell it are the smash, the melted American
 // cheese over pickle and minced onion, and the 60-second wrap that
 // steams the bun soft — the step home versions always skip.
+// The line lands at 151 of the 160 allowed characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
